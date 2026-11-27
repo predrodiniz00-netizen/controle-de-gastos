@@ -655,13 +655,20 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 10 — 28/10
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+
+1. **Desafio do ciclo (em 1 frase):** aprimorar a utilização de funções em Python para organizar melhor o código do Controle de Gastos Pessoais e facilitar a comunicação entre as diferentes partes do CRUD.
+
+2. **O que implementei (commits / arquivos / links):** comecei a utilizar funções com `def` no projeto para definir e executar as ações relacionadas aos gastos. Entretanto, o código ainda não está devidamente modularizado, pois as responsabilidades das funções ainda não estão separadas e organizadas de maneira independente.
+
+3. **Objeto(s) de conhecimento mobilizado(s):** funções em Python (`def`), modularização, organização do código, comunicação entre funções e passagem de informações.
+
+4. **Desvio ou erro encontrado + causa técnica:** tive bastante dificuldade para conectar as informações entre as funções e fazer com que as diferentes partes do código trabalhassem juntas. Essa dificuldade acabou atrasando o desenvolvimento do projeto, pois muitas vezes ficava preso tentando entender como organizar e transmitir as informações corretamente.
+
+5. **Decisão de ajuste + fonte:** recorri principalmente a tutoriais, que ajudaram a solucionar boa parte das dificuldades encontradas. Depois disso, passei a resolver algumas partes por conta própria, utilizando novamente tutoriais e ajuda dos colegas quando surgem novas dúvidas.
+
+6. **Feedback recebido e o que mudei:** recebi comentários positivos dos colegas, que disseram que o projeto estava indo bem, mas ainda não houve uma avaliação técnica específica sobre a organização das funções. Mesmo assim, percebi que utilizar funções facilitou bastante a leitura e a compreensão do código, servindo como pontos de referência quando tenho dificuldade para entender determinadas partes.
+
+7. **Próximo passo:** continuar aprimorando a modularização do projeto, separando melhor as responsabilidades das funções e melhorando a comunicação entre elas para tornar o código mais organizado, compreensível e fácil de manter.
 
 ## 🔵 CICLO 11 — 04/11 — Recursividade
 
