@@ -464,13 +464,19 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 05 — 09/09
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+1. **Desafio do ciclo (em 1 frase):** compreender o funcionamento dos operadores lógicos e aprender a combiná-los com estruturas condicionais em Python.
+
+2. **O que implementei (commits / arquivos / links):** realizei exercícios e pequenos testes utilizando operadores lógicos em conjunto com estruturas condicionais. Experimentei colocar diferentes operadores na mesma expressão para complementar as condições. Ainda não apliquei esses conhecimentos no Controle de Gastos.
+
+3. **Objeto(s) de conhecimento mobilizado(s):** operadores lógicos (`and`, `or` e `not`), estruturas condicionais (`if`, `elif` e `else`) e combinação de condições.
+
+4. **Desvio ou erro encontrado + causa técnica:** inicialmente, tive bastante dificuldade para compreender como combinar os operadores lógicos e as condicionais. Cometi erros durante os exercícios e, mesmo após melhorar, ainda apresento algumas dificuldades ocasionais.
+
+5. **Decisão de ajuste + fonte:** recorri principalmente à ajuda dos colegas de turma, que possuíam maior conhecimento sobre o assunto. Eles explicavam o funcionamento dos operadores e comparavam diferentes formas de implementação, ajudando-me a compreender e corrigir os erros.
+
+6. **Feedback recebido e o que mudei:** recebi orientações dos colegas sobre como os operadores funcionavam e como as combinações poderiam ser implementadas. Essas explicações ajudaram a melhorar minha compreensão do conteúdo.
+
+7. **Próximo passo:** continuar praticando os operadores lógicos e futuramente aplicá-los ao Controle de Gastos, utilizando combinações de condições para implementar novas funcionalidades e regras.
 
 ## 🟠 CICLO 06 — 30/09 — Devolutiva da P1 + repetição: `for`, `while`, `break`, `continue`
 
