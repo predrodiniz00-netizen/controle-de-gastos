@@ -257,13 +257,19 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 | _…_ | _…_ | _…_ |
 
 #### Registro do Ciclo 02 — 19/08
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+1. **Desafio do ciclo (em 1 frase):** compreender variáveis, tipos de dados, entrada e saída de informações e começar a aplicar esses conceitos na organização dos gastos do CRUD.
+
+2. **O que implementei (commits / arquivos / links):** pratiquei variáveis e tipos de dados em exercícios separados e comecei a utilizar listas e `append()` no projeto para registrar informações sobre os gastos, como nomes e preços. Também pratiquei `input()` e `print()`, utilizando principalmente `print()` nos exercícios.
+
+3. **Objeto(s) de conhecimento mobilizado(s):** variáveis, tipos de dados, entrada e saída de dados, listas (`list`), método `append()`, método `remove()`, índices e laços de repetição (`for`).
+
+4. **Desvio ou erro encontrado + causa técnica:** tive dificuldades com a declaração de variáveis, a criação de listas e a organização dos dados. Também encontrei dificuldades para compreender listas dentro de listas, acessar elementos por índices e percorrer os registros. A principal causa foi minha falta de experiência com estruturas de dados.
+
+5. **Decisão de ajuste + fonte:** utilizei principalmente os exercícios realizados em sala de aula para compreender o funcionamento das listas. Quando encontrava dificuldades, recorria à ajuda para identificar os erros e entender como corrigi-los. Depois, testava novamente o código para verificar se a solução funcionava e desenvolver minha autonomia.
+
+6. **Feedback recebido e o que mudei:** o professor demonstrou gostar bastante da ideia do Controle de Gastos Pessoais, mas não sugeriu mudanças específicas na proposta.
+
+7. **Próximo passo:** aprimorar a organização das listas, associando corretamente o nome de cada despesa ao seu respectivo valor, além de praticar o acesso aos elementos e a utilização de laços para percorrer os gastos e calcular o total.
 
 ## 🟢 CICLO 03 — 26/08 — Operadores, fluxogramas e paradigmas
 
