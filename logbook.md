@@ -309,13 +309,19 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 04 — 02/09
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+1. **Desafio do ciclo (em 1 frase):** compreender e praticar estruturas condicionais (`if`, `elif` e `else`) em Python, aprendendo a utilizá-las corretamente na lógica dos programas.
+
+2. **O que implementei (commits / arquivos / links):** acompanhei as explicações do professor e pratiquei as estruturas condicionais por meio dos exercícios realizados em sala de aula. Ainda não implementei essas estruturas no Controle de Gastos, mas pretendo utilizá-las em versões futuras.
+
+3. **Objeto(s) de conhecimento mobilizado(s):** estruturas condicionais (`if`, `elif` e `else`), organização de condições e lógica de programação.
+
+4. **Desvio ou erro encontrado + causa técnica:** tive dificuldades para entender quando utilizar cada estrutura e, durante os exercícios, algumas vezes colocava as condições em ordens incorretas. Isso aconteceu principalmente pela dificuldade inicial em compreender a aplicação das condicionais.
+
+5. **Decisão de ajuste + fonte:** utilizei as explicações do professor e, principalmente, a ajuda dos colegas, que mostravam onde estavam os erros e davam dicas para identificá-los e corrigi-los. Com a prática, consegui compreender melhor o funcionamento das estruturas.
+
+6. **Feedback recebido e o que mudei:** recebi elogios dos colegas pelo meu desempenho nos exercícios. As orientações recebidas também me ajudaram a melhorar a identificação dos erros.
+
+7. **Próximo passo:** continuar avançando no desenvolvimento do Controle de Gastos Pessoais e implementar as estruturas condicionais em versões futuras do projeto, utilizando-as para criar regras e validar informações.
 
 ---
 
