@@ -182,13 +182,19 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 01 — 12/08
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+1. **Desafio do ciclo (em 1 frase):** preparar o ambiente de desenvolvimento, praticar os conceitos iniciais de Python e escolher um projeto que pudesse ser desenvolvido ao longo da disciplina.
+
+2. **O que implementei (commits / arquivos / links):** desenvolvi, com apoio principalmente de tutoriais, uma calculadora básica e uma calculadora de Bhaskara para praticar a lógica de programação. Escolhi como projeto o Controle de Gastos Pessoais, inicialmente considerando uma aplicação web e depois optando por uma aplicação desktop com Tkinter. O desenvolvimento da interface e das primeiras funcionalidades foi iniciado gradualmente.
+
+3. **Objeto(s) de conhecimento mobilizado(s):** lógica de programação; variáveis e tipos de dados; operações aritméticas; entrada e saída de dados; estruturas condicionais; funções; noções iniciais de interface gráfica e componentes do Tkinter. O contato com esses objetos ocorreu por meio dos exercícios iniciais e da construção do aplicativo.
+
+4. **Desvio ou erro encontrado + causa técnica:** a principal dificuldade foi a falta de experiência com ferramentas e desenvolvimento de aplicações. Tive dificuldade para descobrir como estruturar a janela e organizar os elementos da interface com Tkinter. Também encontrei dificuldade para fazer o botão de cadastro executar a ação esperada e adicionar os gastos à lista, pois ainda não sabia como conectar os componentes da interface às funções do programa.
+
+5. **Decisão de ajuste + fonte:** recorri principalmente a tutoriais e a orientações recebidas durante conversas para compreender os conceitos e construir o código desde o início, passo a passo. Para a interface, precisei de bastante ajuda para entender e implementar cada elemento da janela. Também fui decidindo quais funcionalidades acrescentar conforme aprendia. **Referências específicas dos tutoriais: ainda não registradas.**
+
+6. **Feedback recebido (professor/colega) e o que mudei por causa dele:** não houve feedback específico de professor ou colegas nessa etapa; o desenvolvimento ocorreu de forma independente.
+
+7. **Próximo passo:** continuar a implementação do Controle de Gastos Pessoais, aprimorando o cadastro de despesas, a associação entre nome e valor, a listagem dos registros e o cálculo do total gasto.
 
 ## 🟢 CICLO 02 — 19/08 — Variáveis, tipos de dados e entrada/saída
 
