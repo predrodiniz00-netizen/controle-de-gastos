@@ -516,13 +516,13 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 07 — 07/10
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+1. **Desafio do ciclo (em 1 frase):** Organizar listas para armazenar os nomes e os valores dos gastos e exibi-los corretamente no projeto.
+2. **O que implementei (commits / arquivos / links):** Implementei o cadastro de gastos utilizando duas listas temporárias, uma para os nomes e outra para os valores. Ao cadastrar um gasto, ele é adicionado automaticamente à Listbox do Tkinter. Os dados ainda não ficam salvos após o encerramento do programa.
+3. **Objeto(s) de conhecimento mobilizado(s):** Listas, método `append()`, armazenamento temporário de dados e atualização de componentes da interface com Tkinter.
+4. **Desvio ou erro encontrado + causa técnica:** Em algumas tentativas, os valores cadastrados não apareciam na lista exibida, embora os gastos fossem registrados. Não consegui identificar uma causa técnica específica, mas o problema estava relacionado à organização do código e à forma como os valores eram exibidos.
+5. **Decisão de ajuste + fonte:** Busquei ajuda em tutoriais e reorganizei o código diversas vezes, praticamente do zero, testando as alterações até conseguir exibir os valores corretamente.
+6. **Feedback recebido e o que mudei:** Colegas observaram o projeto e deram dicas e sugestões, como nos ciclos anteriores. Não houve uma avaliação formal nem uma mudança específica decorrente desse feedback.
+7. **Próximo passo:** Aprender a organizar os nomes e valores de cada gasto de forma relacionada e, futuramente, implementar cálculos de gastos diários, semanais e mensais.
 
 ## 🟠 CICLO 08 — 14/10 — Busca/consulta e introdução a dicionários e matrizes
 
