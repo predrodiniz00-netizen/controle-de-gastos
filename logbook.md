@@ -580,13 +580,13 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 09 — 21/10
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+1. **Desafio do ciclo (em 1 frase):** Avançar na construção de um CRUD completo, aprendendo a atualizar e excluir gastos já cadastrados.
+2. **O que implementei (commits / arquivos / links):** No Controle de Gastos, implementei o cadastro de despesas e a exibição dos itens na lista. As funções de edição e exclusão ainda não foram implementadas no projeto. Pratiquei essas operações em exemplos e exercícios realizados nas aulas, nos quais testei as funcionalidades e obtive o resultado esperado. Os dados do projeto continuam armazenados temporariamente e são perdidos quando a janela é fechada.
+3. **Objeto(s) de conhecimento mobilizado(s):** Operações CRUD (Create, Read, Update e Delete), manipulação de listas e dados armazenados durante a execução do programa.
+4. **Desvio ou erro encontrado + causa técnica:** Ainda tenho dificuldade para implementar a atualização e a exclusão de itens no projeto pessoal. Também identifiquei que os dados não são persistidos após fechar a janela, pois o projeto ainda utiliza armazenamento temporário.
+5. **Decisão de ajuste + fonte:** Estou estudando e trabalhando gradualmente nessas funcionalidades, buscando ajuda dos colegas e consultando tutoriais. Também visitei projetos de colegas com propostas semelhantes para observar seu funcionamento e utilizá-los como referência.
+6. **Feedback recebido e o que mudei:** Os colegas observaram o projeto e ofereceram dicas e sugestões, como nos ciclos anteriores. Não houve avaliação formal nem mudança específica decorrente desse feedback.
+7. **Próximo passo:** Continuar estudando e implementar as funções de edição e exclusão no Controle de Gastos, além de buscar uma forma de salvar os dados permanentemente. Também pretendo complementar a observação do projeto do colega Guilherme quando tiver o link do repositório.
 
 ### 🧩 CAMPO 05 — Registro de Revisão por Pares
 *Adaptação do **Logbook do Time** (Apêndice C) para o CRUD individual. Documento atualizado pelo **revisor**. Cada decisão técnica relevante deve ter associado o objeto de conhecimento correspondente.*
