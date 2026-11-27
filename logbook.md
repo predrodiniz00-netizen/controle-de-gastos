@@ -537,13 +537,13 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 08 — 14/10
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+1. **Desafio do ciclo (em 1 frase):** Compreender como utilizar listas, dicionários, matrizes e buscas para organizar e consultar informações.
+2. **O que implementei (commits / arquivos / links):** Pratiquei dicionários, matrizes e consultas por meio de exercícios em sala. Ainda não implementei essa organização de maneira definitiva no Controle de Gastos, que continua utilizando armazenamento temporário.
+3. **Objeto(s) de conhecimento mobilizado(s):** Listas, dicionários, matrizes, busca e consulta de dados.
+4. **Desvio ou erro encontrado + causa técnica:** Tive dificuldade inicial para compreender como estruturar listas e fazer determinadas funcionalidades funcionarem. Não identifiquei um erro específico de busca durante o ciclo.
+5. **Decisão de ajuste + fonte:** UtilizeI principalmente as explicações das aulas, além de dicas de colegas e tutoriais em vídeo, para compreender os exemplos e superar as dificuldades.
+6. **Feedback recebido e o que mudei:** Colegas observaram os exercícios e deram dicas e sugestões, como nos ciclos anteriores. Não houve avaliação formal nem alteração específica no projeto decorrente desse feedback.
+7. **Próximo passo:** Aprofundar o uso de dicionários, matrizes e buscas, buscando aplicá-los ao armazenamento e à consulta dos gastos.
 
 ---
 
