@@ -490,13 +490,19 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 06 — 30/09
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido (inclui devolutiva da P1) e o que mudei:** _…_
-7. **Próximo passo:** _…_
+1. **Desafio do ciclo (em 1 frase):** compreender o funcionamento dos laços de repetição em Python e aprender a utilizá-los para executar comandos de maneira organizada.
+
+2. **O que implementei (commits / arquivos / links):** pratiquei `for` e `while` por meio dos exercícios realizados em sala de aula, acompanhando as explicações do professor. Conheci também `break` e `continue` nas aulas, mas ainda não cheguei a utilizá-los na prática. Não implementei os laços no Controle de Gastos, mas pretendo incorporá-los futuramente.
+
+3. **Objeto(s) de conhecimento mobilizado(s):** laços de repetição (`for` e `while`), conceitos de repetição, condições de parada e apresentação dos comandos `break` e `continue`.
+
+4. **Desvio ou erro encontrado + causa técnica:** tive dificuldades para compreender a diferença entre `for` e `while`. Em alguns exercícios, os laços acabavam executando infinitamente ou repetindo operações mais vezes do que deveriam, como somas que deveriam acontecer apenas uma vez. Isso ocorreu por dificuldades na organização dos comandos e na lógica de repetição.
+
+5. **Decisão de ajuste + fonte:** procurei identificar e corrigir alguns erros sozinho e, em situações mais difíceis, recorri à ajuda dos colegas, que explicavam o funcionamento dos laços e compartilhavam dicas para melhorar minha compreensão.
+
+6. **Feedback recebido (inclui devolutiva da P1) e o que mudei:** recebi bastante ajuda e orientações dos colegas durante os exercícios. A correção e a nota da P1 ainda não foram disponibilizadas, portanto, esse ponto será complementado posteriormente.
+
+7. **Próximo passo:** continuar praticando `for` e `while` para desenvolver mais segurança na utilização dos laços e posteriormente aplicá-los ao Controle de Gastos, principalmente na organização e manipulação das listas.
 
 ## 🟠 CICLO 07 — 07/10 — Listas: armazenamento e iteração
 
