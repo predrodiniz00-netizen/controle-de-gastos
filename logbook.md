@@ -282,13 +282,19 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 03 — 26/08
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+1. **Desafio do ciclo (em 1 frase):** compreender os operadores matemáticos e começar a aplicar a lógica de programação por meio de exercícios práticos em Python.
+
+2. **O que implementei (commits / arquivos / links):** desenvolvi uma calculadora com as quatro operações matemáticas básicas (adição, subtração, multiplicação e divisão) e implementei também o cálculo de Bhaskara, reunindo diferentes funcionalidades em um único programa.
+
+3. **Objeto(s) de conhecimento mobilizado(s):** operadores aritméticos, conceitos básicos de operadores relacionais, contato inicial com operadores lógicos, variáveis e tipos numéricos.
+
+4. **Desvio ou erro encontrado + causa técnica:** tive dificuldades para transformar os cálculos em código. Durante os testes, algumas operações acabavam interferindo em outras e apresentavam resultados incorretos. Também encontrei erros na escrita e organização do código.
+
+5. **Decisão de ajuste + fonte:** consultei tutoriais para entender como implementar cada funcionalidade corretamente e identificar onde estavam os erros. A partir dessas orientações, fui ajustando o código e testando as operações.
+
+6. **Feedback recebido e o que mudei:** um colega da turma avaliou meu trabalho e gostou da maneira como consegui reunir várias funcionalidades em uma única calculadora.
+
+7. **Próximo passo:** avançar para o desenvolvimento do meu projeto pessoal, o Controle de Gastos Pessoais, aplicando os conhecimentos adquiridos durante as atividades anteriores.
 
 ## 🟢 CICLO 04 — 02/09 — Estruturas condicionais: `if`, `elif`, `else`
 
