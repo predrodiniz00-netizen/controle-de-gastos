@@ -804,31 +804,31 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 
 **7a. O que eu pensava no início do ciclo (com base no Campo 01 — registrar a hipótese inicial e os objetos de conhecimento que achava conhecer):**
 
-> _…_
+> No início da disciplina, comecei praticamente do zero, sem experiência anterior com programação. Não sabia muito bem por onde começar nem como desenvolver um projeto. Tinha dificuldade para compreender os códigos e colocar em prática cada funcionalidade. Ao longo das aulas, fui aprendendo novos conceitos, ganhando experiência e percebendo que a programação exige prática, raciocínio e dedicação.
 
 **7b. O que aprendi — conceitos, princípios ou relações técnicas que não dominava no início e que agora consigo explicar com precisão (mínimo 3 objetos de conhecimento):**
 
 | OBJETO DE CONHECIMENTO | O QUE EU NÃO DOMINAVA | O QUE APRENDI E CONSIGO DEMONSTRAR | EVIDÊNCIA (campo do Logbook onde aparece) |
 |---|---|---|---|
-| _…_ | _…_ | _…_ | _…_ |
-| _…_ | _…_ | _…_ | _…_ |
-| _…_ | _…_ | _…_ | _…_ |
+| Fundamentos de Python | Tinha dificuldade com variáveis, tipos de dados, condicionais e estruturas de repetição. | Hoje consigo compreender melhor esses conceitos e utilizá-los em exercícios e partes do meu projeto. | Ciclos 02, 04, 05 e 06 |
+| Listas e estruturas de dados | Não entendia bem como adicionar, remover e acessar elementos de uma lista. | Aprendi a utilizar operações como `append()`, `remove()` e índices para manipular informações dos gastos. | Ciclos 02 e 07 |
+| Funções e organização do código | Tinha dificuldade para conectar as funções e organizar as partes do programa. | Compreendo melhor a finalidade das funções e consigo identificar algumas partes do código, embora ainda tenha dificuldade para modularizar e simplificar o projeto sozinho. | Ciclos 10 e 12 |
 
 **7c. Conceitos que precisei corrigir ao longo do ciclo — onde eu estava equivocado e o que o corrigiu (Fechamento Teórico, pesquisa, Peer Review, arguição):**
 
-1. **Equívoco:** _…_ — **Correção:** _…_
-   **O que corrigiu:** _…_
-2. **Equívoco:** _…_ — **Correção:** _…_
-   **O que corrigiu:** _…_
+1. **Equívoco:** não sabia por onde começar a desenvolver uma funcionalidade nem como fazer as diferentes partes do código trabalharem juntas. — **Correção:** comecei a compreender melhor a construção do programa conforme pratiquei, consultei tutoriais e recebi ajuda dos colegas.  
+   **O que corrigiu:** exercícios em sala, desenvolvimento do CRUD e tutoriais.
+
+2. **Equívoco:** tinha pouca compreensão sobre como organizar e manipular informações utilizando listas e funções. — **Correção:** passei a entender melhor como adicionar e remover elementos, acessar informações e dividir algumas responsabilidades do código.  
+   **O que corrigiu:** prática com Python, exercícios e aplicação dos conceitos no projeto.
 
 **7d. Transferência — como este aprendizado se aplica a um contexto diferente do problema trabalhado (ao menos 1 exemplo concreto da área de formação):**
 
-> _…_
+> Até o momento, não identifiquei outro projeto ou contexto no qual pretenda aplicar esses conhecimentos. Minha prioridade é finalizar e aprimorar o Controle de Gastos Pessoais. Futuramente, pretendo utilizar o conhecimento adquirido para desenvolver novos projetos e enfrentar outros desafios na programação.
 
 **7e. Avaliação honesta do próprio percurso — o que ainda não domino e preciso aprofundar após este ciclo:**
 
-> _…_
-
+> Ainda preciso desenvolver minha capacidade de compreender os códigos e entender melhor como cada parte funciona e se conecta com as demais. Também tenho dificuldades para organizar e simplificar o código, principalmente ao implementar novas funcionalidades. Meu objetivo não é apenas memorizar comandos, mas praticar e compreender sua utilização para conseguir desenvolver soluções com mais autonomia. Também pretendo aprofundar meus conhecimentos em Python e estudar outras tecnologias, como HTML, CSS, JavaScript e Java.
 ---
 
 # 🏁 DEFESA TÉCNICA — quarta 18/11
