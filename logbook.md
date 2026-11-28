@@ -737,13 +737,20 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 12 — 11/11
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+
+1. **Desafio do ciclo (em 1 frase):** melhorar a qualidade e a organização do Controle de Gastos Pessoais por meio da refatoração e da correção de problemas no código.
+
+2. **O que implementei (commits / arquivos / links):** reorganizei algumas funções, excluí trechos de código e reconstruí algumas partes do projeto do zero. Essas mudanças foram realizadas durante o desenvolvimento, mas não foram documentadas formalmente na época.
+
+3. **Objeto(s) de conhecimento mobilizado(s):** refatoração, organização de funções, identificação e correção de erros, manutenção e qualidade de código.
+
+4. **Desvio ou erro encontrado + causa técnica:** encontrei dificuldades na integração entre diferentes partes do código. Algumas funções não se conectavam corretamente com as partes seguintes, faltavam elementos e a estrutura acabava ficando confusa, dificultando a continuidade do desenvolvimento.
+
+5. **Decisão de ajuste + fonte:** recorri a tutoriais e à ajuda de colegas para compreender os problemas e encontrar maneiras de reorganizar o código. Em algumas situações, foi necessário reconstruir partes do projeto para conseguir avançar.
+
+6. **Feedback recebido e o que mudei:** não recebi feedback técnico diferente dos colegas ou do professor. Entretanto, percebi por conta própria que o projeto melhorou em comparação com o início, quando considerava sua estrutura bastante desorganizada. Ainda existem pontos que precisam de melhorias, mas hoje consigo identificar e compreender algumas partes do código com mais facilidade, embora ainda tenha dificuldades com estruturas mais complexas.
+
+7. **Próximo passo:** continuar aprimorando o Controle de Gastos Pessoais, aprofundar meus conhecimentos em Python e aprender outras linguagens de programação que possam contribuir para a implementação de novas funcionalidades. Pretendo continuar desenvolvendo esse projeto como uma aplicação pessoal e utilizar os conhecimentos adquiridos para criar outros projetos no futuro.
 
 ### 🧩 CAMPO 05 — Registro de Revisão por Pares (revisão nº 2)
 
