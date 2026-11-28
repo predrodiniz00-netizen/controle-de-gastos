@@ -684,13 +684,20 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 11 — 04/11
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+
+1. **Desafio do ciclo (em 1 frase):** compreender o conceito de recursividade em Python e identificar possíveis aplicações no desenvolvimento do Controle de Gastos Pessoais.
+
+2. **O que implementei (commits / arquivos / links):** não implementei recursividade no projeto, pois ainda não compreendi suficientemente o conceito para utilizá-lo. Durante o desenvolvimento, utilizei anotações explicativas para identificar a finalidade de cada parte do código, facilitando minha compreensão e organização nos projetos.
+
+3. **Objeto(s) de conhecimento mobilizado(s):** recursividade, funções em Python, organização e documentação do código por meio de explicações e anotações.
+
+4. **Desvio ou erro encontrado + causa técnica:** tive dificuldade para compreender a lógica da recursividade, principalmente o funcionamento de uma função que chama a si mesma. Ainda não consegui assimilar completamente esse conceito.
+
+5. **Decisão de ajuste + fonte:** decidi deixar o estudo aprofundado da recursividade para outro momento, pois ainda não identifiquei uma aplicação que considere interessante para meu projeto. Preferi concentrar meus esforços no desenvolvimento do Controle de Gastos Pessoais.
+
+6. **Feedback recebido e o que mudei:** assim como nos ciclos anteriores, recebi comentários positivos dos colegas sobre o andamento do projeto, mas não houve uma avaliação técnica específica sobre recursividade ou sobre minha implementação.
+
+7. **Próximo passo:** continuar aprimorando o Controle de Gastos Pessoais, buscando melhorar sua organização, funcionalidades e estrutura. Meu objetivo é transformar esse primeiro projeto em uma aplicação pessoal cada vez mais completa e útil para minhas necessidades.
 
 ### 🧩 CAMPO 06 — Próximos passos para a defesa
 *AV Qualis — Grupo 3 | Individual | Quinta 26/11, 23h59*
